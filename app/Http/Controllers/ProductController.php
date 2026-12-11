@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Barryvdh\DomPDF\Facade\Pdf;
 use App\Models\Product;
 
 class ProductController extends Controller
@@ -75,5 +76,13 @@ class ProductController extends Controller
         $product->delete();
         return redirect()->route('products.index')->with('succes','barang berhasil dihapus');
 
+    }
+    //fungsi download pdf
+    public function downloadPdf(){
+        //ambil semua data tabel product
+        $products =\App\models\product::all();
+        //muat halaman viwe khusus
+        $pdf = Pdf::loadView('products/product_pdf', compact('products'));
+        return $pdf->download('Laporan-Data-Product-Petshop.pdf');
     }
 }

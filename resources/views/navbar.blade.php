@@ -23,18 +23,18 @@
         Dashboard
     </a>
 
-    <a href="#"
-       class="flex items-center gap-1 text-gray-700 hover:text-[#B08968]">
-        <span class="material-icons text-sm">shopping_cart</span>
-        Transaksi
-    </a>
+    <a href="{{ route('transactions.index') }}"
+   class="flex items-center gap-1 text-gray-700 hover:text-[#B08968]">
+    <span class="material-icons text-sm">shopping_cart</span>
+    Transaksi
+</a>
+<a href="{{ route('transactions.history') }}"
+   class="flex items-center gap-2 text-gray-700 hover:text-amber-700">
+    <span class="material-icons">history</span>
+    Riwayat Transaksi
+</a>
 
-    <a href="#"
-       class="flex items-center gap-1 text-gray-700 hover:text-[#B08968]">
-        <span class="material-icons text-sm">inventory_2</span>
-        Produk
-    </a>
-
+    
 </div>
     Halo, {{ Auth::user()->name }}
 </span>

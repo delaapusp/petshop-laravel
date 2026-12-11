@@ -10,18 +10,23 @@
 </head>
 <body class="bg-gray-100">
     @include('navbar')
-
-    <div class="container mx-auto p-5">
-
-        <h1 class="text-2xl font-bold mb-5">Tabel Item Petshop</h1>
-
+    <div class="flex gap-2 mb-5">
         <button
             type="button"
             onclick="toggle_modal()"
             class="bg-gradient-to-r from-[#E6C7B2] to-[#B08968] text-white px-5 py-2 rounded-lg hover:from-[#D8B4A0] hover:to-[#9C6644] transition duration-300 shadow">
             + Tambah Item
         </button>
+        <a href="{{route('products.pdf')}}" class="bg-red-500 text-white px-4 py-2 rounded-lg font-medium flex items-center gap-1 hover:bg-red-700 transition">
+            <span class="material-icons text-sm">picture_as_pdf</span>Simpan Sebagai Pdf
+        </a>
+</div>
 
+    <div class="container mx-auto p-5">
+
+        <h1 class="text-2xl font-bold mb-5">Tabel Item Petshop</h1>
+
+       
         <table class="table-auto w-full mt-5 border-collapse border bg-white">
     <thead>
         <tr class="bg-[#DDB892] text-[#5C4033]">
